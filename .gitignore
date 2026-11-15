@@ -1,0 +1,32 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded datasets
+data/
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Temporary outputs
+outputs/
+logs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
