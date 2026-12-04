@@ -1,0 +1,15 @@
+{
+    "model": "CNN",
+    "best_epoch": 25,
+    "trainable_parameters": 20042,
+    "training_loss": 1.0282947241889107,
+    "training_accuracy": 63.913333333333334,
+    "validation_loss": 1.0790217336654664,
+    "validation_accuracy": 61.96,
+    "epochs": 25,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "optimizer": "Adam",
+    "seed": 42
+}

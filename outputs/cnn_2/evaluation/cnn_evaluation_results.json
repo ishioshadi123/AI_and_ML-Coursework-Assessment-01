@@ -1,0 +1,10 @@
+{
+    "model": "CNN",
+    "test_loss": 1.063610196685791,
+    "test_accuracy": 62.68,
+    "macro_precision": 0.6278047991329797,
+    "macro_recall": 0.6268,
+    "macro_f1_score": 0.6235616083274109,
+    "trainable_parameters": 20042,
+    "best_epoch": 25
+}
