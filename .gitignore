@@ -14,15 +14,6 @@ __pycache__/
 # Downloaded datasets
 data/
 
-# Model checkpoints
-checkpoints/
-*.pth
-*.pt
-*.ckpt
-
-# Temporary outputs
-outputs/
-logs/
 
 # System files
 .DS_Store
