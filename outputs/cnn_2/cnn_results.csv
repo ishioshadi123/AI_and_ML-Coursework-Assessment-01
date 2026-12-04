@@ -1,0 +1,8 @@
+Metrics,Value
+trainable_parameters,20042.0
+training_accuracy,63.913333333333334
+validation_accuracy,61.96
+test_accuracy,62.68
+training_loss,1.0282947241889107
+validation_loss,1.0790217336654664
+test_loss,1.063610196685791
