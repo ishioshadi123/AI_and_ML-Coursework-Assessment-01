@@ -1,0 +1,3 @@
+Activation,Best Epoch,Best Val Accuracy (%),Val Loss at Best Epoch
+ReLU,23,53.72,1.331822032928467
+LeakyReLU,25,54.67999999999999,1.3172463708877564
