@@ -1,0 +1,19 @@
+{
+    "model": "CNN + Data Augmentation",
+    "training_loss": 1.1126475991461011,
+    "training_accuracy": 60.702222222222225,
+    "validation_loss": 1.1190604833602906,
+    "validation_accuracy": 60.440000000000005,
+    "testing_loss": 1.1382323442459106,
+    "testing_accuracy": 59.9,
+    "accuracy_gap_pp": 0.8022222222222268,
+    "best_epoch": 25,
+    "epochs configured": 25,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "seed": 42,
+    "trainable_parameters": 20042,
+    "augmentation": "RandomAffine(degrees=10, translate=(0.10, 0.10))",
+    "gap_definition": "clean training accuracy minus test accuracy, percentage points"
+}
