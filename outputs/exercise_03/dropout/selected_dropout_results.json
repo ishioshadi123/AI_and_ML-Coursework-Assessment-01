@@ -1,0 +1,12 @@
+{
+    "model": "CNN with Dropout",
+    "dropout_rate": 0.1,
+    "best_epoch": 25,
+    "training_accuracy": 64.7311111111111,
+    "training_loss": 1.0150407310591805,
+    "validation_accuracy": 63.1,
+    "validation_loss": 1.0419892393112182,
+    "testing_accuracy": 63.2,
+    "testing_loss": 1.0540708093643187,
+    "accuracy_gap_pp": 1.5311111111111018
+}

@@ -1,0 +1,13 @@
+{
+    "model": "Baseline CNN",
+    "training_loss": 1.1449095109409757,
+    "training_accuracy": 59.55777777777777,
+    "testing_loss": 1.1769207927703857,
+    "testing_accuracy": 58.209999999999994,
+    "epochs configured": 25,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "seed": 42,
+    "trainable_parameters": 20042
+}
