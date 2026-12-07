@@ -1,3 +1,0 @@
-Model,Architecture,Trainable Parameters,Trainable Accuracy (%),Validation Accuracy (%),Test Accuracy (%),Training Loss,Validation Loss,Test Loss
-MLP,Exercise 01 MLP,1707274.0,68.38,52.66,53.07,0.89465,1.482056,1.466268
-CNN,2 Conv2D + 1 Linear,20042.0,63.93333333333333,62.82,62.34,1.021718624581231,1.0749630424499512,1.0689481788635253

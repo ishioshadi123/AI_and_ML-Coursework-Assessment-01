@@ -1,3 +1,0 @@
-Experiment,Rotation,Translation,Best epoch,Validation accuracy,Validation loss
-Affine 10,10,10%,25,68.10000000000001,0.9210952663421631
-Affine 5,5,5%,25,68.60000000000001,0.893095906162262
