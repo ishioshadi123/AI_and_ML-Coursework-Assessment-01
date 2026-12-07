@@ -1,5 +1,5 @@
 Model,Technique,Best Epoch,Trainable Parameters,Training Accuracy (%),Validation Accuracy (%),Test Accuracy (%),Training Loss,Validation Loss,Test Loss,Train-Test Gap (pp),Train-Validation Gap (pp),Validation Accuracy Change (pp),Test Accuracy Change (pp),Train-Test Gap Change (pp)
-Baseline CNN,No additional regularisation,23,21962,74.68444444444444,71.48,70.95,0.7404792060216268,0.8451975532531738,0.8422007911682129,3.734444444444435,3.2044444444444338,0.0,0.0,0.0
+Baseline CNN,No additional regularisation,23,21962,74.68444444444444,71.48,70.95,0.7404792078230116,0.8451975532531738,0.8422007911682129,3.734444444444435,3.2044444444444338,0.0,0.0,0.0
 CNN + Dropout,Dropout rate = 0.1,24,21962,74.95111111111112,71.52,71.97,0.7380750376489428,0.8255810395717621,0.8270500819206238,2.981111111111119,3.4311111111111217,0.03999999999999204,1.019999999999996,-0.7533333333333161
 CNN + Data Augmentation,"Compose(
     RandomAffine(degrees=[-5.0, 5.0], translate=(0.05, 0.05), interpolation=bilinear)
