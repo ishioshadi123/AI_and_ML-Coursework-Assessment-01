@@ -8,11 +8,12 @@
     "conv_layers": 2,
     "parameters": 10474,
     "trainable_parameters": 10474,
-    "final_train_loss": 1.1334797693888345,
-    "final_validation_loss": 1.141453522014618,
+    "best_epoch": 24,
+    "final_train_loss": 1.1214474450217353,
+    "final_validation_loss": 1.1556540353775024,
     "final_validation_accuracy": 59.96,
-    "training_loss": 1.110237457508511,
-    "training_accuracy": 60.96,
-    "validation_loss": 1.141453522014618,
+    "training_loss": 1.1214474450217353,
+    "training_accuracy": 60.888888888888886,
+    "validation_loss": 1.1556540353775024,
     "validation_accuracy": 59.96
 }
