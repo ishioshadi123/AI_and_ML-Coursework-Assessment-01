@@ -22,5 +22,5 @@ Thumbs.db
 # Secrets
 .env
 
-/outputs/exercise_03_clean_run1/
-/outputs/exercise_03_clean_run2/
+/outputs/exercise_03/exercise_03_clean_run2
+/outputs/exercise_03/exercise_03_clean_run1
